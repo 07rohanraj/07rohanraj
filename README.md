@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @07rohanraj
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+👋 Hi, I'm **Rohan** — a Software Engineer who enjoys building things and understanding how they work.
 
-<!---
-07rohanraj/07rohanraj is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+👀 I'm interested in **Backend Engineering, System Design, Distributed Systems, and AI**. I enjoy solving problems, exploring ideas, and turning complex requirements into practical solutions.
+
+🌱 I'm currently learning **DSA, System Design, Cloud, Docker, and AI/LLM technologies**.
+
+💞️ I'm looking to collaborate on **meaningful open-source projects, developer tools, backend systems, and AI-powered applications**.
+
+📫 How to reach me: **[LinkedIn](YOUR_LINKEDIN_URL)** | **[Email](mailto:YOUR_EMAIL)**
